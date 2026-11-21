@@ -1074,6 +1074,17 @@
     $$(".law-tool [data-tool]").forEach(btn => {
       btn.addEventListener("click", () => {
         $("#tool-" + btn.dataset.tool).textContent = templates[btn.dataset.tool];
+  const requestedTool=new URLSearchParams(location.search).get("tool");
+  if(requestedTool && Object.prototype.hasOwnProperty.call(templates,requestedTool)){
+    const studio=document.getElementById("view-studio");
+    document.querySelectorAll(".law-view").forEach(v=>v.classList.remove("active"));
+    if(studio) studio.classList.add("active");
+    const output=document.getElementById("tool-"+requestedTool);
+    if(output){
+      output.textContent=templates[requestedTool];
+      setTimeout(()=>output.scrollIntoView({behavior:"smooth",block:"center"}),60);
+    }
+  }
       });
     });
   }
