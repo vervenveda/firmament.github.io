@@ -1,0 +1,147 @@
+{
+  "schema": "firmament-student-document-inventory-v1",
+  "version": "1.0.0",
+  "audited_repo": "vervenveda/firmament.github.io",
+  "educational_boundary": "Firmament templates are educational drafting and study aids. Students must verify jurisdiction-specific requirements and seek qualified legal review before signing, filing, submitting, or relying on a legal document.",
+  "documents": [
+    {
+      "id": "nda",
+      "title": "Non-Disclosure Agreement (NDA) · Draft Outline",
+      "category": "creative-business",
+      "student_use": "Confidential collaborations, early-stage commissions, shared concepts, vendors, assistants, or project discussions where confidentiality terms need to be understood.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Firmament_Law_index.html?draft=nda",
+      "curriculum_fit": [
+        "contracts",
+        "collaborations",
+        "commission intake",
+        "confidentiality",
+        "client work"
+      ]
+    },
+    {
+      "id": "custom-notes",
+      "title": "Blank Custom Legal Notes",
+      "category": "creative-business",
+      "student_use": "Create a structured contract-review, copyright, licensing, consignment, image-use, release, insurance, or negotiation question sheet before qualified review.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Firmament_Law_index.html?draft=blank",
+      "curriculum_fit": [
+        "copyright",
+        "licensing",
+        "gallery terms",
+        "consignment",
+        "client scope",
+        "insurance",
+        "legal research boundary"
+      ]
+    },
+    {
+      "id": "commercial-lease",
+      "title": "Commercial Lease Outline · Draft",
+      "category": "studio-business",
+      "student_use": "Learn the terms commonly reviewed when renting studio, retail, exhibition, or shared commercial space.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Firmament_Law_index.html?draft=leaseCommercial",
+      "curriculum_fit": [
+        "studio operating model",
+        "residency/studio space",
+        "venue terms",
+        "commercial space"
+      ]
+    },
+    {
+      "id": "rights-remedies",
+      "title": "Rights & Remedies Map",
+      "category": "rights-evidence",
+      "student_use": "Separate facts, jurisdiction, possible rights/duties, deadlines, evidence, remedies, safety concerns, and sources before escalating a dispute or seeking help.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=rights",
+      "curriculum_fit": [
+        "contract red flags",
+        "scams",
+        "rights clauses",
+        "disputes",
+        "negotiation",
+        "public art"
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Governance Ethics Checklist",
+      "category": "public-professional-practice",
+      "student_use": "Review conflicts, transparency, records, public money, procurement, participation, complaints, and stewardship when working with organizations or public-art programs.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=ethics",
+      "curriculum_fit": [
+        "public art",
+        "municipal calls",
+        "nonprofit/arts council work",
+        "grant stewardship"
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public Records Request Outline",
+      "category": "public-research",
+      "student_use": "Learn how to describe public records narrowly, identify date ranges/formats, and verify jurisdiction-specific public-records rules.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=records",
+      "curriculum_fit": [
+        "public art research",
+        "municipal procurement research",
+        "public commissions"
+      ]
+    },
+    {
+      "id": "case-brief",
+      "title": "Case Brief Builder",
+      "category": "legal-literacy",
+      "student_use": "IRAC-style scaffold for reading and summarizing a court decision when copyright, contracts, speech, or creative-rights cases are assigned for study.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=case",
+      "curriculum_fit": [
+        "copyright/IP study",
+        "contract law literacy",
+        "creative rights research"
+      ]
+    },
+    {
+      "id": "public-comment",
+      "title": "Public Comment Planner",
+      "category": "civic-participation",
+      "student_use": "Structure a respectful evidence-based public comment when an arts, cultural, zoning, public-space, or agency rule directly affects creative practice.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=comment",
+      "curriculum_fit": [
+        "public art",
+        "arts policy",
+        "agency rules",
+        "community arts"
+      ]
+    },
+    {
+      "id": "bill-tracker",
+      "title": "Bill Tracker Worksheet",
+      "category": "civic-literacy",
+      "student_use": "Track a bill neutrally when legislation affecting copyright, arts funding, creative labor, public art, or cultural policy is studied.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Law_Governance_hall_index.html?tool=bill",
+      "curriculum_fit": [
+        "arts policy",
+        "copyright legislation",
+        "creative labor",
+        "public funding"
+      ]
+    },
+    {
+      "id": "legal-prep",
+      "title": "Legal Preparation & Interview Guide",
+      "category": "qualified-review",
+      "student_use": "Organize facts, dates, concerns, questions, and documents before speaking with a lawyer or legal-aid provider.",
+      "url": "https://vervenveda.com/firmament.github.io/apps/Firmament_Questionaire_index.html",
+      "curriculum_fit": [
+        "contract review",
+        "disputes",
+        "rights questions",
+        "professional legal review"
+      ]
+    }
+  ],
+  "excluded_from_arts_core": [
+    "Living Will — personal estate/health planning, not part of the Arts certificate.",
+    "Trust Planning Worksheet — estate planning, not part of the Arts certificate.",
+    "Residential Lease Outline — personal housing, not part of the Arts certificate."
+  ]
+}
